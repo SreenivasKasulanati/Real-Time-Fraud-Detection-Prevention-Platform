@@ -1,0 +1,31 @@
+# Real-Time Fraud Detection & Prevention Platform
+# Requirements for Google AI Agents Capstone Project
+
+# Google AI and ADK Dependencies
+google-generativeai>=0.3.0
+google-cloud-aiplatform>=1.38.0
+
+# Core Python Dependencies
+python-dateutil>=2.8.2
+pytz>=2023.3
+
+# Data Processing
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Optional: For enhanced functionality
+# streamlit>=1.28.0  # Uncomment for dashboard
+# plotly>=5.17.0     # Uncomment for visualizations
+
+# Development and Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+
+# For production deployment (optional)
+# google-cloud-run>=0.10.0
+# google-cloud-logging>=3.5.0
+# gunicorn>=21.2.0
+# uvicorn>=0.24.0
+
+# Note: The system works without google-generativeai
+# It will fall back to rule-based pattern matching if not installed
