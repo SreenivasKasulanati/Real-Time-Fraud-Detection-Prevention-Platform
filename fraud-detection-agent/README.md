@@ -1,7 +1,7 @@
 # Real-Time Fraud Detection & Prevention Platform
 
 **Google AI Agents Capstone Project**
-*Enterprise Agent Submission - Due December 1, 2025*
+*Enterprise Agent Submission*
 
 A production-ready, multi-agent fraud detection system powered by Google's Gemini AI and Agent Development Kit (ADK). This platform demonstrates advanced agent orchestration, parallel execution, and intelligent decision-making for real-time financial fraud prevention.
 
